@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "role": "admin",
+    "name": "Admin Number One",
+    "email": "admin1@gmail.com",
+    "password": "admin@1234",
+    "address": "Dhaka"
+  },
+  {
+    "id": 2,
+    "role": "user",
+    "name": "User Number One",
+    "email": "user1@gmail.com",
+    "password": "user@1234",
+    "address": "Dhaka"
+  },
+  {
+    "id": 3,
+    "role": "user",
+    "name": "Wahid",
+    "email": "wahid@gmail.com",
+    "password": "wahid@1234",
+    "address": "Khilkhet, Dhaka"
+  },
+  {
+    "id": 4,
+    "role": "user",
+    "name": "Jamir",
+    "email": "jamir@gmail.com",
+    "password": "jamir@1234",
+    "address": "gulshan"
+  },
+  {
+    "id": 5,
+    "role": "user",
+    "name": "Fahim",
+    "email": "fahim@gmail.com",
+    "password": "fahim@1234",
+    "address": "badda, Dhaka"
+  },
+  {
+    "id": 6,
+    "role": "admin",
+    "name": "Admin number two",
+    "email": "admin2@gmail.com",
+    "password": "admin@1234",
+    "address": "DHaka"
+  },
+  {
+    "id": 7,
+    "role": "admin",
+    "name": "Admin number two",
+    "email": "admin3@gmail.com",
+    "password": "admin@1234",
+    "address": "DHaka"
+  },
+  {
+    "id": 8,
+    "role": "admin",
+    "name": "Admin number two",
+    "email": "admin4@gmail.com",
+    "password": "admin@1234",
+    "address": "DHaka"
+  }
+]
